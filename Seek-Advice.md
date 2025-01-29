@@ -4,6 +4,8 @@ Created by Nina, the Seek Advice button is a tool meant to provide specific advi
 
 This tool was meant for 1956 Red and 1952 Blue, two mods that unfortunately got cancelled. Thankfully, the code to this feature is not lost, and is now public.
 
+[You can find the code to do this right here!](https://github.com/ItsAstronomical/tcttools/blob/main/Custom%20Functions%20and%20Buttons/Seek%20Advice.js)
+
 ![Sorry, 1952Blue isn't releasing - this is just a beta image.](https://github.com/ItsAstronomical/tcttools/blob/main/images/advice.png?raw=true)
 
 ## How It Works
