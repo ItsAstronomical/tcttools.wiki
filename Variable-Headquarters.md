@@ -1,6 +1,8 @@
 # Variable Headquarters
 
-Using Nina's "Seek Advice" function meant for 1956 Red/1952 Blue, I've put together a simple screen that can be used to display a variety of information to the player. It can be as simple or as dynamic as needed
+Using Nina's "Seek Advice" function meant for 1956 Red/1952 Blue, I've put together a simple screen that can be used to display a variety of information to the player. It can be as simple or as dynamic as needed.
+
+Looking for a demo? Play 1912: The Men in the Arena or The End of History: 1996 on New Campaign Trail or Campaign Trail Showcase to see this tool in action!
 
 [You can find the code to do this right here!](https://github.com/ItsAstronomical/tcttools/blob/main/Custom%20Functions%20and%20Buttons/Variable%20Headquarters.js)
 
