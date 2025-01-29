@@ -53,5 +53,5 @@ if((ans == 5155 || ans == 5156 ) && richards >= 2){
 
 ## Installation
 
-Everything will be in your Code 2, but make sure to put `var changeGameDisp` and `e.vpSwitcher` outside of the cyoAdventure function (which again, you'll only need one of. Define all the variables for the VP, set the conditions for increasing their score, create the code to add them to the list, and viola! 
+Everything will be in your Code 2, but make sure to put `var changeGameDisp` and `e.vpSwitcher` outside of the `cyoAdventure` function (which again, you'll only need one of. Define all the variables for the VP, set the conditions for increasing their score, create the code to add them to the list, and viola! 
 
