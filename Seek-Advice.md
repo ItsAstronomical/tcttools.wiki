@@ -25,15 +25,15 @@ However, you need to make sure all the `question_pk` that are called upon correl
 
 `campaignTrail_temp.advisors` - The four (or less) possible characters that you want to give advice.
 
-- 'pk' - ID number. For example, 5000
+- `pk` - ID number. For example, 5000
 - `name` - Sets the character's name
-- 'picture' - Link to the image used. Must be a direct URL. 
+- `picture` - Link to the image used. Must be a direct URL. 
 
 `campaignTrail_temp.advice` - Holds all the text you wish to use. 
 
-- 'advisor_pk' - Sets which advisor you want the text to appear for. So for example, 5000 would cause it to appear for Advisor 1
+- `advisor_pk` - Sets which advisor you want the text to appear for. So for example, 5000 would cause it to appear for Advisor 1
 - `question_pk` - Chooses which question the advice will appear on. Again, said question must exist or it will break.
-- 'advice' - Sets the text that will be shown.
+- `advice` - Sets the text that will be shown.
 
 
 ```js
